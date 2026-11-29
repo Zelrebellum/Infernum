@@ -10,6 +10,9 @@ public class StoryIntroController : MonoBehaviour
 
     private void Start()
     {
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+
         if (slides != null && slides.Length > 0)
         {
             ShowSlide();
@@ -26,7 +29,7 @@ public class StoryIntroController : MonoBehaviour
         if (currentSlide == slides.Length - 1)
         {
             loadingLevel = true;
-            SceneManager.LoadScene("Sloth");
+            SceneManager.LoadScene("EndingScreen");
             return;
         }
 

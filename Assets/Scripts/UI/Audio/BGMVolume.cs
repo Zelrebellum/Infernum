@@ -27,6 +27,7 @@ public class BGMVolume : MonoBehaviour
         audioSource.volume = originalVolume * Mathf.Clamp01(volume);
     }
 
+    //
     private void OnDisable()
     {
         VolumeSettings.BGMVolumeChanged -= ApplyVolume;

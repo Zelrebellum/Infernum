@@ -306,7 +306,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7377123605912236338, guid: 401c6c0053e7c114f891ec7878af6674, type: 3}
       propertyPath: m_text
-      value: 'Hell is surreal. It feels familiar yet foreign and brings out something in you that is deep down and hidden, exposing the cardinal sins of humanity. Each layer of Hell is the embodiment of one of the seven deadly sins. '
+      value: "You\u2019ve survived Sloth and Wrath. Deeper still, the other sins await. "
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1040,6 +1040,10 @@ PrefabInstance:
     - target: {fileID: 3625936631542113731, guid: 401c6c0053e7c114f891ec7878af6674, type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7377123605912236338, guid: 401c6c0053e7c114f891ec7878af6674, type: 3}
+      propertyPath: m_text
+      value: "The descent isn\u2019t over. More levels are in development.\r\n"
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

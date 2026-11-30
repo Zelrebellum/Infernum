@@ -8916,6 +8916,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 594544501515765557, guid: 8ca7eb4388fa0378c861ddaa0ec8474e, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1300367548783929847, guid: 8ca7eb4388fa0378c861ddaa0ec8474e, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -8928,10 +8932,46 @@ PrefabInstance:
       propertyPath: m_text
       value: Wrath
       objectReference: {fileID: 0}
+    - target: {fileID: 2277260750178751681, guid: 8ca7eb4388fa0378c861ddaa0ec8474e, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -50
+      objectReference: {fileID: 0}
+    - target: {fileID: 2277260750178751681, guid: 8ca7eb4388fa0378c861ddaa0ec8474e, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 200
+      objectReference: {fileID: 0}
+    - target: {fileID: 7105848586492507434, guid: 8ca7eb4388fa0378c861ddaa0ec8474e, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: cee0d7e7946d0484f9987765f84a8145, type: 3}
     - target: {fileID: 7107099012906889932, guid: 8ca7eb4388fa0378c861ddaa0ec8474e, type: 3}
       propertyPath: dashSource
       value: 
       objectReference: {fileID: 2042287273}
+    - target: {fileID: 7107099012906889932, guid: 8ca7eb4388fa0378c861ddaa0ec8474e, type: 3}
+      propertyPath: onCooldownBarColor.b
+      value: 0.15686275
+      objectReference: {fileID: 0}
+    - target: {fileID: 7107099012906889932, guid: 8ca7eb4388fa0378c861ddaa0ec8474e, type: 3}
+      propertyPath: onCooldownBarColor.g
+      value: 0.41568628
+      objectReference: {fileID: 0}
+    - target: {fileID: 7107099012906889932, guid: 8ca7eb4388fa0378c861ddaa0ec8474e, type: 3}
+      propertyPath: onCooldownBarColor.r
+      value: 0.7882353
+      objectReference: {fileID: 0}
+    - target: {fileID: 7107099012906889932, guid: 8ca7eb4388fa0378c861ddaa0ec8474e, type: 3}
+      propertyPath: wrathCooldownBarColor.b
+      value: 0.15686275
+      objectReference: {fileID: 0}
+    - target: {fileID: 7107099012906889932, guid: 8ca7eb4388fa0378c861ddaa0ec8474e, type: 3}
+      propertyPath: wrathCooldownBarColor.g
+      value: 0.41568628
+      objectReference: {fileID: 0}
+    - target: {fileID: 7107099012906889932, guid: 8ca7eb4388fa0378c861ddaa0ec8474e, type: 3}
+      propertyPath: wrathCooldownBarColor.r
+      value: 0.7882353
+      objectReference: {fileID: 0}
     - target: {fileID: 7137139620788129005, guid: 8ca7eb4388fa0378c861ddaa0ec8474e, type: 3}
       propertyPath: m_Name
       value: UIHud
@@ -9020,6 +9060,18 @@ PrefabInstance:
       propertyPath: player
       value: 
       objectReference: {fileID: 2042287271}
+    - target: {fileID: 8311575089748153063, guid: 8ca7eb4388fa0378c861ddaa0ec8474e, type: 3}
+      propertyPath: m_Color.b
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8311575089748153063, guid: 8ca7eb4388fa0378c861ddaa0ec8474e, type: 3}
+      propertyPath: m_Color.g
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8311575089748153063, guid: 8ca7eb4388fa0378c861ddaa0ec8474e, type: 3}
+      propertyPath: m_Color.r
+      value: 0.4415095
+      objectReference: {fileID: 0}
     - target: {fileID: 8525796694446584885, guid: 8ca7eb4388fa0378c861ddaa0ec8474e, type: 3}
       propertyPath: m_Sprite
       value: 

@@ -20,6 +20,9 @@ public class RisingEnemy : MonoBehaviour
     private Collider collider;
     public float EnemySurface => collider.bounds.max.y;
 
+    public float RiseProgress =>
+    Mathf.InverseLerp(startingPosition.y, endPos.position.y, transform.position.y);
+
     void Awake()
     {
         manager = FindAnyObjectByType<PlayerManager>();

@@ -67,9 +67,14 @@ public class EndingCreditsScroll : MonoBehaviour
     public void SkipCredits()
     {
         StopAllCoroutines();
-
+        isScrolling = false;
         Time.timeScale = 1f;
+        StartCoroutine(SkipAfterClickSound());
+    }
 
+    private IEnumerator SkipAfterClickSound()
+    {
+        yield return new WaitForSecondsRealtime(0.2f);
         SceneManager.LoadScene("MainMenu");
     }
 }

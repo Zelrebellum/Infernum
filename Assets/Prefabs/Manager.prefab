@@ -312,7 +312,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d555557afadd9cfd1aa9836904dcbbc0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelManager
-  levelType: 0
+  levelType: 1
   nextSceneName: Wrath
   slothOverlay: {fileID: 0}
   wrathHUD: {fileID: 0}
@@ -323,7 +323,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2077191435195531950}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 7236940d9f92f46b2b2da7d32371e0fd, type: 3}
   m_Name: 
@@ -343,10 +343,11 @@ MonoBehaviour:
   dashForceMultiplier: 1.5
   jumpMultiplier: 1.25
   wrathFOV: 75
-  enemyDetectionRange: 15
-  closestEnemyRange: 3
+  enemyDetectionRange: 20
+  closestEnemyRange: 5
   maxEnemyWrathGain: 20
   enemy: {fileID: 0}
+  wrathOverlay: {fileID: 0}
 --- !u!114 &1033188292635389544
 MonoBehaviour:
   m_ObjectHideFlags: 0

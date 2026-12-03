@@ -22,8 +22,8 @@ public class Dash : MonoBehaviour
     [SerializeField, Range(0.5f, 10.0f)] private float dashCooldownDuration = 2.5f;
     [Header("FOV")]
 
-    [SerializeField] private float dashFOV = 120;
-    [SerializeField] private float FOVfade = 1.5f;
+    [SerializeField] private float dashFOV = 100;
+    [SerializeField] private float FOVfade = 100.0f;
     private bool dashFOVActive;
 
     [Header("Cooldown")]

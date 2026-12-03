@@ -184,6 +184,8 @@ MonoBehaviour:
     m_Bits: 64
   risingGravityMultiplier: 1.2
   fallingGravityMultiplier: 1.6
+  jumpBufferTime: 0.1
+  jumpBufferTimer: 0
   endZoneJumpMultiplier: 0.5
   playerCamera: {fileID: 2250898964316632270}
   crouchingHeight: 1
@@ -226,9 +228,14 @@ MonoBehaviour:
   maxLedgeHeight: 10
   minLedgeHeight: 0.2
   maximumMantleFallSpeed: 3
-  climbSpeed: 10.8
+  climbSpeed: 7
   momentumRetention: 0.8
-  scaleCooldown: 0.5
+  minimumMantleSpeed: 1
+  approachVelocityInfluence: 0.6
+  mantleYOffset: 0.3
+  mantleForwardOffset: 0.5
+  mantleArcHeight: 1
+  mantleCooldown: 0.5
 --- !u!114 &4335015046802814074
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -266,7 +273,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dash
   dashMomentumDuration: 0.2
   impulseForce: 7
-  dashCooldownDuration: 2
+  dashCooldownDuration: 3
   dashFOV: 120
   FOVfade: 5
   cooldownRemaining: 0

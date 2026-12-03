@@ -26,23 +26,46 @@ public class PlayerHUD : MonoBehaviour
     private float timer;
     private Image standImage;
 
+    private TitleCardTransition openingTitleCard;
+    private bool waitingForOpening;
+
     private void Awake()
     {
         if (standIcon != null)
         {
             standImage = standIcon.GetComponent<Image>();
         }
+
+        // Don't show at Title card
+        openingTitleCard = GetComponentInChildren<TitleCardTransition>();
+        if (timerText != null && timerText.enabled &&
+            openingTitleCard != null && openingTitleCard.isActiveAndEnabled)
+        {
+            timerText.enabled = false;
+            waitingForOpening = true;
+        }
     }
 
     private void Update()
     {
-        timer += Time.deltaTime;
+        if (waitingForOpening)
+        {
+            if ((openingTitleCard == null || !openingTitleCard.isActiveAndEnabled) &&
+                !BlinkTransition.IsPlaying)
+            {
+                waitingForOpening = false;
+                timerText.enabled = true;
+            }
+        }
+        else
+        {
+            timer += Time.deltaTime;
+        }
 
         if (timerText != null)
         {
             int minutes = Mathf.FloorToInt(timer / 60f);
             int seconds = Mathf.FloorToInt(timer % 60f);
-
             timerText.text = $"{minutes:00}:{seconds:00}";
         }
 
@@ -121,7 +144,7 @@ public class PlayerHUD : MonoBehaviour
         scale.x = Mathf.Clamp01(progress);
         hudCooldown.transform.localScale = scale;
     }
-    
+
     public void UpdateWrathMeter(float percentage)
     {
         wrathMeterFill.fillAmount = Mathf.Clamp01(percentage);

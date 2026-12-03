@@ -120,7 +120,7 @@ public class WrathManager : MonoBehaviour
                 break;
         }
         
-        playerHUD.UpdateWrathMeter(GetWrathPercentage());
+        playerHUD.UpdateWrathMeter(enemy.RiseProgress);
 
     }
 

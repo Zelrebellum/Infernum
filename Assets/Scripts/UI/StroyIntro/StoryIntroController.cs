@@ -29,7 +29,7 @@ public class StoryIntroController : MonoBehaviour
         if (currentSlide == slides.Length - 1)
         {
             loadingLevel = true;
-            SceneManager.LoadScene("EndingScreen");
+            SceneManager.LoadScene("EndingCredits");
             return;
         }
 

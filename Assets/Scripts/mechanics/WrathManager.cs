@@ -11,7 +11,7 @@ public class WrathManager : MonoBehaviour
     [Header("Wrath Meter")]
     [SerializeField, Min(0.01f)] private float maxWrath = 100f;
     [SerializeField] private float currentWrath;
-    [SerializeField] private float wrathDashCooldown = 1.0f;
+    [SerializeField] private float wrathDashCooldown = 11.0f;
     
     [Header("Wrath Dash")]
 
@@ -67,6 +67,7 @@ public class WrathManager : MonoBehaviour
     private PlayerManager playerManager;
     private PlayerMovement movement;
     public PlayerMovement PlayerMovement => movement;
+    [SerializeField] private GameObject wrathOverlay;
     
     private CameraController camControl;
     private PlayerHUD playerHUD;
@@ -119,7 +120,7 @@ public class WrathManager : MonoBehaviour
                 break;
         }
         
-        playerHUD.UpdateWrathMeter(GetWrathPercentage());
+        playerHUD.UpdateWrathMeter(enemy.RiseProgress);
 
     }
 
@@ -127,6 +128,7 @@ public class WrathManager : MonoBehaviour
     {
         stateTimer = 0;
         wrathState = WrathState.Active;
+        wrathOverlay.SetActive(true);
         movement.SetWrathBonuses(speedMultiplier, jumpMultiplier);
         camControl.SetBaseFOV(wrathFOV);
     }
@@ -135,6 +137,7 @@ public class WrathManager : MonoBehaviour
     {
         currentWrath = 0f;
         stateTimer = 0;
+        wrathOverlay.SetActive(false);
         wrathState = WrathState.Recovery;
         movement.SetWrathBonuses(1.0f, 1.0f);
         camControl.SetBaseFOV(camControl.StartFOV);

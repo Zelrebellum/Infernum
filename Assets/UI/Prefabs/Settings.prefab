@@ -2306,7 +2306,7 @@ MonoBehaviour:
     R - Reset Camera'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 6ffe14b2a30ac894ab2bcd361c1b9166, type: 2}
-  m_sharedMaterial: {fileID: -2133476868112004593, guid: 6ffe14b2a30ac894ab2bcd361c1b9166, type: 2}
+  m_sharedMaterial: {fileID: 2100000, guid: ac78f6498621d0c4e9e78302cf336de5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -3296,7 +3296,7 @@ MonoBehaviour:
   m_text: MASTER VOLUME
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 6ffe14b2a30ac894ab2bcd361c1b9166, type: 2}
-  m_sharedMaterial: {fileID: -2133476868112004593, guid: 6ffe14b2a30ac894ab2bcd361c1b9166, type: 2}
+  m_sharedMaterial: {fileID: 2100000, guid: ac78f6498621d0c4e9e78302cf336de5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4028,7 +4028,7 @@ MonoBehaviour:
   m_text: UI VOLUME
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 6ffe14b2a30ac894ab2bcd361c1b9166, type: 2}
-  m_sharedMaterial: {fileID: -2133476868112004593, guid: 6ffe14b2a30ac894ab2bcd361c1b9166, type: 2}
+  m_sharedMaterial: {fileID: 2100000, guid: ac78f6498621d0c4e9e78302cf336de5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4242,7 +4242,7 @@ MonoBehaviour:
   m_text: BGM VOLUME
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 6ffe14b2a30ac894ab2bcd361c1b9166, type: 2}
-  m_sharedMaterial: {fileID: -2133476868112004593, guid: 6ffe14b2a30ac894ab2bcd361c1b9166, type: 2}
+  m_sharedMaterial: {fileID: 2100000, guid: ac78f6498621d0c4e9e78302cf336de5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

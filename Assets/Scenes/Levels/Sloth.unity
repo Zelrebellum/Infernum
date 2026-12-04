@@ -6276,6 +6276,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4540892239285159115, guid: 8ca7eb4388fa0378c861ddaa0ec8474e, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4647097075985034557, guid: 8ca7eb4388fa0378c861ddaa0ec8474e, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -7082,6 +7086,10 @@ PrefabInstance:
       propertyPath: wrathHUD
       value: 
       objectReference: {fileID: 971655686}
+    - target: {fileID: 6426600540507772770, guid: adad24a04d0236d44809594d08c6aca1, type: 3}
+      propertyPath: levelType
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6426600540507772770, guid: adad24a04d0236d44809594d08c6aca1, type: 3}
       propertyPath: slothOverlay
       value: 

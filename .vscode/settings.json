@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "infernum.slnx"
+    "dotnet.defaultSolution": "Infernum.slnx"
 }

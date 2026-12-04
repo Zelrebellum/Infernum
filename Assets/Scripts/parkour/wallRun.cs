@@ -46,7 +46,7 @@ public class WallRun : MonoBehaviour
 
     public bool Wallrunning => wallrunning;
 
-    private float delayTimer;
+    private float delayTimer = 0.0f;
     
 
     private void Start()
@@ -92,9 +92,9 @@ public class WallRun : MonoBehaviour
 
         rayDirection = -transform.up;
         rayDirection = new Vector3(
-            (rayDirection.x + transform.right.x * side) / 2.0f,
-            (rayDirection.y + transform.right.y * side) / 2.0f,
-            (rayDirection.z + transform.right.z * side) / 2.0f
+            (rayDirection.x + transform.right.x * side),
+            (rayDirection.y + transform.right.y * side),
+            (rayDirection.z + transform.right.z * side)
         );
 
         onWall = Physics.Raycast(

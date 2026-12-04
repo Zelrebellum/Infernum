@@ -296,7 +296,7 @@ public class PlayerMovement : MonoBehaviour
         if (jumpBufferTimer > 0)
         {
 
-            if ((!airborne || wall.Wallrunning) &&
+            if (
                 !isCrouching &&
                 !ledgeMantle.IsMantling)
             {
@@ -314,6 +314,8 @@ public class PlayerMovement : MonoBehaviour
 
     private void DoJump()
     {
+
+
         float effectiveJumpForce = jumpForce * wrathJumpMultiplier;
         Vector3 velocity = rb.linearVelocity;
 
@@ -325,10 +327,10 @@ public class PlayerMovement : MonoBehaviour
         
         rb.AddForce(transform.up * effectiveJumpForce, ForceMode.Impulse);
 
-        if (wall.Wallrunning)
+        /*if (wall.Wallrunning)
         {
             wall.StopWallrun();
-        }       
+        }     */  
     }
     
     public void SetEndZoneJump(bool reduced)
@@ -386,7 +388,8 @@ public class PlayerMovement : MonoBehaviour
 
     public void OnJump(InputAction.CallbackContext context)
     {
-        if (!context.performed)
+        if (!context.performed ||
+            (airborne && !wall.Wallrunning))
         {
             return;
         }

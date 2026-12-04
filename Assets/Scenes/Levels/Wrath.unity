@@ -5184,46 +5184,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: pillar3
       objectReference: {fileID: 0}
-    - target: {fileID: 2731766926206418078, guid: d81045d37fa4d8d47bb825635d5210a9, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 14.976362
-      objectReference: {fileID: 0}
-    - target: {fileID: 2731766926206418078, guid: d81045d37fa4d8d47bb825635d5210a9, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -5.07
-      objectReference: {fileID: 0}
-    - target: {fileID: 2731766926206418078, guid: d81045d37fa4d8d47bb825635d5210a9, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -5.4219856
-      objectReference: {fileID: 0}
-    - target: {fileID: 2731766926206418078, guid: d81045d37fa4d8d47bb825635d5210a9, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.8040044
-      objectReference: {fileID: 0}
-    - target: {fileID: 2731766926206418078, guid: d81045d37fa4d8d47bb825635d5210a9, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0.003440535
-      objectReference: {fileID: 0}
-    - target: {fileID: 2731766926206418078, guid: d81045d37fa4d8d47bb825635d5210a9, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0.16339712
-      objectReference: {fileID: 0}
-    - target: {fileID: 2731766926206418078, guid: d81045d37fa4d8d47bb825635d5210a9, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0.5717223
-      objectReference: {fileID: 0}
-    - target: {fileID: 2731766926206418078, guid: d81045d37fa4d8d47bb825635d5210a9, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: -10.446
-      objectReference: {fileID: 0}
-    - target: {fileID: 2731766926206418078, guid: d81045d37fa4d8d47bb825635d5210a9, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 15.734
-      objectReference: {fileID: 0}
-    - target: {fileID: 2731766926206418078, guid: d81045d37fa4d8d47bb825635d5210a9, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 69.386
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5823,8 +5783,12 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8347532555686729222, guid: adad24a04d0236d44809594d08c6aca1, type: 3}
+      propertyPath: dataPath
+      value: PlaytestData.json
+      objectReference: {fileID: 0}
+    - target: {fileID: 8347532555686729222, guid: adad24a04d0236d44809594d08c6aca1, type: 3}
       propertyPath: eventName
-      value: Locations-Wrath
+      value: Wrath
       objectReference: {fileID: 0}
     - target: {fileID: 8347532555686729222, guid: adad24a04d0236d44809594d08c6aca1, type: 3}
       propertyPath: objectToRecord

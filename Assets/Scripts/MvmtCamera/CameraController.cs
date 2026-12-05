@@ -130,19 +130,10 @@ public class CameraController : MonoBehaviour
             playerCam.transform.rotation = newLook;
         }
     }
-
-    public void OnReset(InputAction.CallbackContext context)
+    
+    public void CameraReset()
     {
-        if (context.performed)
-        {
-            CameraReset();
-        }
-    }
-
-    private void CameraReset()
-    {
-        transform.rotation = Quaternion.Euler(0f, 0f, 0f);
-        playerCam.transform.rotation = Quaternion.Euler(0f, 0f, 0f);
+        playerCam.transform.localRotation = Quaternion.identity;
     }
 
     public void OnFocus()

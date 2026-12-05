@@ -152,6 +152,7 @@ public class PlayerManager : MonoBehaviour
         }
         
         camControl.ResetFOV();
+        camControl.CameraReset();
     }
 
     public void OnReset(InputAction.CallbackContext context)

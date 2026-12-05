@@ -31,8 +31,7 @@ public class CameraController : MonoBehaviour
 
     private void Awake()
     {
-        transform.rotation = Quaternion.Euler(0f, 0f, 0f);
-        playerCam.transform.rotation = Quaternion.Euler(0f, 0f, 0f);
+        playerCam.transform.localRotation = Quaternion.identity;
 
         startFOV = playerCam.fieldOfView;
         currentFOV = startFOV;
